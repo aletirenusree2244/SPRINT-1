@@ -1,0 +1,8 @@
+rule,severity,table,row_id,message
+DQ-04,WARNING,balancesheet,105,balance difference 0.010
+DQ-04,WARNING,balancesheet,454,balance difference 0.010
+DQ-04,WARNING,balancesheet,1000,balance difference 0.010
+DQ-04,WARNING,balancesheet,1065,balance difference 0.010
+DQ-04,WARNING,balancesheet,1103,balance difference 0.010
+DQ-09,WARNING,profitandloss,46,dividend 65.555 > 50% equity 131.04000000000002
+DQ-13,WARNING,profitandloss,92,coverage years=2

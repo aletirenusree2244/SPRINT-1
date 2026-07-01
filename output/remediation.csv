@@ -1,0 +1,354 @@
+rule,severity,table,row_id,message,action
+DQ-04,WARNING,balancesheet,105,balance difference 0.010,
+DQ-04,WARNING,balancesheet,454,balance difference 0.010,
+DQ-04,WARNING,balancesheet,1000,balance difference 0.010,
+DQ-04,WARNING,balancesheet,1065,balance difference 0.010,
+DQ-04,WARNING,balancesheet,1103,balance difference 0.010,
+DQ-09,WARNING,profitandloss,10,dividend 31.22 > 50% equity 50.76,
+DQ-09,WARNING,profitandloss,29,dividend 154.41 > 50% equity 291.49,
+DQ-09,WARNING,profitandloss,40,dividend 85.86 > 50% equity 129.57,
+DQ-09,WARNING,profitandloss,46,dividend 125.43 > 50% equity 131.11,
+DQ-09,WARNING,profitandloss,47,dividend 15.81 > 50% equity 23.93,
+DQ-09,WARNING,profitandloss,53,dividend 135.43 > 50% equity 265.09,
+DQ-09,WARNING,profitandloss,58,dividend 139.17 > 50% equity 146.88,
+DQ-09,WARNING,profitandloss,89,dividend 54.57 > 50% equity 32.35,
+DQ-09,WARNING,profitandloss,91,dividend 110.45 > 50% equity 73.83,
+DQ-09,WARNING,profitandloss,106,dividend 91.41 > 50% equity 76.19,
+DQ-09,WARNING,profitandloss,125,dividend 39.14 > 50% equity 67.02,
+DQ-09,WARNING,profitandloss,133,dividend 89.39 > 50% equity 23.48,
+DQ-09,WARNING,profitandloss,139,dividend 68.62 > 50% equity 92.08,
+DQ-09,WARNING,profitandloss,164,dividend 63.2 > 50% equity 69.05,
+DQ-09,WARNING,profitandloss,165,dividend 32.5 > 50% equity 49.04,
+DQ-09,WARNING,profitandloss,173,dividend 57.6 > 50% equity 23.44,
+DQ-09,WARNING,profitandloss,177,dividend 78.24 > 50% equity 39.6,
+DQ-09,WARNING,profitandloss,179,dividend 85.7 > 50% equity 127.43,
+DQ-09,WARNING,profitandloss,182,dividend 94.24 > 50% equity 24.79,
+DQ-09,WARNING,profitandloss,189,dividend 91.29 > 50% equity 140.48,
+DQ-09,WARNING,profitandloss,190,dividend 75.6 > 50% equity 61.73,
+DQ-09,WARNING,profitandloss,193,dividend 52.85 > 50% equity 33.34,
+DQ-09,WARNING,profitandloss,195,dividend 171.4 > 50% equity 191.32,
+DQ-09,WARNING,profitandloss,203,dividend 179.76 > 50% equity 58.28,
+DQ-09,WARNING,profitandloss,209,dividend 59.72 > 50% equity 42.32,
+DQ-09,WARNING,profitandloss,210,dividend 89.55 > 50% equity 169.8,
+DQ-09,WARNING,profitandloss,214,dividend 100.0 > 50% equity 91.19,
+DQ-09,WARNING,profitandloss,220,dividend 60.6 > 50% equity 64.46,
+DQ-09,WARNING,profitandloss,240,dividend 56.52 > 50% equity 44.08,
+DQ-09,WARNING,profitandloss,241,dividend 50.56 > 50% equity 22.24,
+DQ-09,WARNING,profitandloss,247,dividend 139.87 > 50% equity 24.89,
+DQ-09,WARNING,profitandloss,267,dividend 21.65 > 50% equity 41.35,
+DQ-09,WARNING,profitandloss,271,dividend 100.44 > 50% equity 116.83,
+DQ-09,WARNING,profitandloss,279,dividend 157.97 > 50% equity 246.83,
+DQ-09,WARNING,profitandloss,283,dividend 24.02 > 50% equity 39.51,
+DQ-09,WARNING,profitandloss,287,dividend 85.22 > 50% equity 103.53,
+DQ-09,WARNING,profitandloss,288,dividend 34.09 > 50% equity 60.31,
+DQ-09,WARNING,profitandloss,314,dividend 59.17 > 50% equity 110.57,
+DQ-09,WARNING,profitandloss,315,dividend 125.22 > 50% equity 118.88,
+DQ-09,WARNING,profitandloss,326,dividend 137.37 > 50% equity 78.8,
+DQ-09,WARNING,profitandloss,329,dividend 203.67 > 50% equity 305.6,
+DQ-09,WARNING,profitandloss,343,dividend 46.85 > 50% equity 47.11,
+DQ-09,WARNING,profitandloss,350,dividend 35.21 > 50% equity 25.52,
+DQ-09,WARNING,profitandloss,352,dividend 63.7 > 50% equity 84.27,
+DQ-09,WARNING,profitandloss,355,dividend 66.47 > 50% equity 96.24,
+DQ-09,WARNING,profitandloss,364,dividend 148.88 > 50% equity 278.45,
+DQ-09,WARNING,profitandloss,365,dividend 100.97 > 50% equity 75.02,
+DQ-09,WARNING,profitandloss,366,dividend 73.07 > 50% equity 110.67,
+DQ-09,WARNING,profitandloss,367,dividend 71.63 > 50% equity 105.46,
+DQ-09,WARNING,profitandloss,368,dividend 31.81 > 50% equity 36.49,
+DQ-09,WARNING,profitandloss,380,dividend 22.12 > 50% equity 26.65,
+DQ-09,WARNING,profitandloss,384,dividend 86.06 > 50% equity 86.21,
+DQ-09,WARNING,profitandloss,399,dividend 26.23 > 50% equity 28.1,
+DQ-09,WARNING,profitandloss,401,dividend 38.95 > 50% equity 72.9,
+DQ-09,WARNING,profitandloss,406,dividend 33.31 > 50% equity 47.13,
+DQ-09,WARNING,profitandloss,407,dividend 66.22 > 50% equity 82.05,
+DQ-09,WARNING,profitandloss,411,dividend 74.74 > 50% equity 75.52,
+DQ-09,WARNING,profitandloss,446,dividend 33.4 > 50% equity 27.12,
+DQ-09,WARNING,profitandloss,452,dividend 73.64 > 50% equity 49.14,
+DQ-09,WARNING,profitandloss,501,dividend 123.09 > 50% equity 163.01,
+DQ-09,WARNING,profitandloss,510,dividend 31.95 > 50% equity 52.98,
+DQ-09,WARNING,profitandloss,511,dividend 84.96 > 50% equity 148.81,
+DQ-09,WARNING,profitandloss,512,dividend 70.58 > 50% equity 28.78,
+DQ-09,WARNING,profitandloss,516,dividend 143.95 > 50% equity 170.37,
+DQ-09,WARNING,profitandloss,522,dividend 80.76 > 50% equity 45.92,
+DQ-09,WARNING,profitandloss,527,dividend 130.63 > 50% equity 233.78,
+DQ-09,WARNING,profitandloss,534,dividend 51.32 > 50% equity 92.49,
+DQ-09,WARNING,profitandloss,538,dividend 103.93 > 50% equity 98.61,
+DQ-09,WARNING,profitandloss,548,dividend 78.61 > 50% equity 75.94,
+DQ-09,WARNING,profitandloss,549,dividend 31.26 > 50% equity 22.1,
+DQ-09,WARNING,profitandloss,552,dividend 76.51 > 50% equity 54.31,
+DQ-09,WARNING,profitandloss,555,dividend 80.57 > 50% equity 140.48,
+DQ-09,WARNING,profitandloss,557,dividend 87.72 > 50% equity 89.8,
+DQ-09,WARNING,profitandloss,559,dividend 55.56 > 50% equity 89.88,
+DQ-09,WARNING,profitandloss,564,dividend 45.01 > 50% equity 66.16,
+DQ-09,WARNING,profitandloss,577,dividend 101.0 > 50% equity 44.49,
+DQ-09,WARNING,profitandloss,583,dividend 109.69 > 50% equity 217.83,
+DQ-09,WARNING,profitandloss,590,dividend 60.2 > 50% equity 104.79,
+DQ-09,WARNING,profitandloss,596,dividend 163.97 > 50% equity 39.26,
+DQ-09,WARNING,profitandloss,603,dividend 57.39 > 50% equity 72.85,
+DQ-09,WARNING,profitandloss,615,dividend 41.49 > 50% equity 82.9,
+DQ-09,WARNING,profitandloss,617,dividend 112.23 > 50% equity 176.26,
+DQ-09,WARNING,profitandloss,643,dividend 56.9 > 50% equity 68.0,
+DQ-09,WARNING,profitandloss,646,dividend 82.17 > 50% equity 40.03,
+DQ-09,WARNING,profitandloss,650,dividend 57.36 > 50% equity 30.04,
+DQ-09,WARNING,profitandloss,654,dividend 64.07 > 50% equity 33.2,
+DQ-09,WARNING,profitandloss,681,dividend 101.68 > 50% equity 196.68,
+DQ-09,WARNING,profitandloss,686,dividend 68.19 > 50% equity 54.78,
+DQ-09,WARNING,profitandloss,692,dividend 103.06 > 50% equity 91.63,
+DQ-09,WARNING,profitandloss,696,dividend 134.25 > 50% equity 63.63,
+DQ-09,WARNING,profitandloss,703,dividend 27.89 > 50% equity 30.34,
+DQ-09,WARNING,profitandloss,719,dividend 135.46 > 50% equity 68.68,
+DQ-09,WARNING,profitandloss,724,dividend 76.74 > 50% equity 74.38,
+DQ-09,WARNING,profitandloss,726,dividend 54.67 > 50% equity 75.55,
+DQ-09,WARNING,profitandloss,738,dividend 77.63 > 50% equity 137.07,
+DQ-09,WARNING,profitandloss,741,dividend 167.01 > 50% equity 73.65,
+DQ-09,WARNING,profitandloss,744,dividend 85.57 > 50% equity 89.21,
+DQ-09,WARNING,profitandloss,745,dividend 162.48 > 50% equity 303.31,
+DQ-09,WARNING,profitandloss,752,dividend 139.9 > 50% equity 159.0,
+DQ-09,WARNING,profitandloss,760,dividend 93.89 > 50% equity 72.29,
+DQ-09,WARNING,profitandloss,777,dividend 32.22 > 50% equity 39.13,
+DQ-09,WARNING,profitandloss,781,dividend 96.87 > 50% equity 129.93,
+DQ-09,WARNING,profitandloss,782,dividend 96.54 > 50% equity 26.03,
+DQ-09,WARNING,profitandloss,791,dividend 78.55 > 50% equity 110.41,
+DQ-09,WARNING,profitandloss,800,dividend 79.77 > 50% equity 103.86,
+DQ-09,WARNING,profitandloss,802,dividend 94.33 > 50% equity 36.78,
+DQ-09,WARNING,profitandloss,823,dividend 52.82 > 50% equity 60.88,
+DQ-09,WARNING,profitandloss,826,dividend 32.87 > 50% equity 53.39,
+DQ-09,WARNING,profitandloss,838,dividend 94.32 > 50% equity 101.07,
+DQ-09,WARNING,profitandloss,850,dividend 63.97 > 50% equity 69.9,
+DQ-09,WARNING,profitandloss,855,dividend 71.57 > 50% equity 102.28,
+DQ-09,WARNING,profitandloss,857,dividend 36.32 > 50% equity 62.12,
+DQ-09,WARNING,profitandloss,876,dividend 96.72 > 50% equity 94.8,
+DQ-09,WARNING,profitandloss,879,dividend 138.06 > 50% equity 67.4,
+DQ-09,WARNING,profitandloss,880,dividend 113.66 > 50% equity 120.45,
+DQ-09,WARNING,profitandloss,897,dividend 65.18 > 50% equity 61.38,
+DQ-09,WARNING,profitandloss,902,dividend 67.58 > 50% equity 61.2,
+DQ-09,WARNING,profitandloss,903,dividend 52.28 > 50% equity 85.71,
+DQ-09,WARNING,profitandloss,910,dividend 84.12 > 50% equity 38.03,
+DQ-09,WARNING,profitandloss,921,dividend 11.47 > 50% equity 20.58,
+DQ-09,WARNING,profitandloss,929,dividend 92.38 > 50% equity 125.27,
+DQ-09,WARNING,profitandloss,933,dividend 87.02 > 50% equity 22.38,
+DQ-09,WARNING,profitandloss,936,dividend 65.42 > 50% equity 77.95,
+DQ-09,WARNING,profitandloss,941,dividend 65.42 > 50% equity 129.63,
+DQ-09,WARNING,profitandloss,950,dividend 72.25 > 50% equity 103.59,
+DQ-09,WARNING,profitandloss,975,dividend 174.22 > 50% equity 278.89,
+DQ-09,WARNING,profitandloss,977,dividend 104.55 > 50% equity 145.14,
+DQ-09,WARNING,profitandloss,978,dividend 51.74 > 50% equity 38.93,
+DQ-09,WARNING,profitandloss,980,dividend 108.34 > 50% equity 68.1,
+DQ-09,WARNING,profitandloss,998,dividend 87.68 > 50% equity 102.91,
+DQ-09,WARNING,profitandloss,1000,dividend 62.67 > 50% equity 46.3,
+DQ-09,WARNING,profitandloss,1003,dividend 61.29 > 50% equity 23.5,
+DQ-09,WARNING,profitandloss,1010,dividend 56.68 > 50% equity 59.11,
+DQ-09,WARNING,profitandloss,1015,dividend 43.02 > 50% equity 35.88,
+DQ-09,WARNING,profitandloss,1027,dividend 115.95 > 50% equity 160.82,
+DQ-09,WARNING,profitandloss,1038,dividend 40.53 > 50% equity 76.35,
+DQ-09,WARNING,profitandloss,1043,dividend 30.58 > 50% equity 57.74,
+DQ-09,WARNING,profitandloss,1048,dividend 16.83 > 50% equity 30.32,
+DQ-09,WARNING,profitandloss,1050,dividend 56.3 > 50% equity 70.38,
+DQ-09,WARNING,profitandloss,1061,dividend 198.58 > 50% equity 46.49,
+DQ-09,WARNING,profitandloss,1078,dividend 52.22 > 50% equity 37.4,
+DQ-09,WARNING,profitandloss,1079,dividend 112.47 > 50% equity 216.48,
+DQ-09,WARNING,profitandloss,1090,dividend 51.51 > 50% equity 43.91,
+DQ-09,WARNING,profitandloss,1104,dividend 65.31 > 50% equity 69.99,
+DQ-09,WARNING,profitandloss,1149,dividend 64.8 > 50% equity 85.02,
+DQ-09,WARNING,profitandloss,1156,dividend 48.0 > 50% equity 83.18,
+DQ-09,WARNING,profitandloss,1170,dividend 25.07 > 50% equity 25.02,
+DQ-09,WARNING,profitandloss,1171,dividend 101.55 > 50% equity 104.22,
+DQ-09,WARNING,profitandloss,1174,dividend 95.73 > 50% equity 33.5,
+DQ-09,WARNING,profitandloss,1177,dividend 39.96 > 50% equity 37.33,
+DQ-09,WARNING,profitandloss,1192,dividend 144.95 > 50% equity 175.79,
+DQ-09,WARNING,profitandloss,1194,dividend 79.27 > 50% equity 27.88,
+DQ-09,WARNING,profitandloss,1208,dividend 81.63 > 50% equity 73.88,
+DQ-09,WARNING,profitandloss,1223,dividend 70.17 > 50% equity 97.88,
+DQ-09,WARNING,profitandloss,1235,dividend 69.71 > 50% equity 22.92,
+DQ-09,WARNING,profitandloss,1237,dividend 55.18 > 50% equity 51.66,
+DQ-09,WARNING,profitandloss,1251,dividend 24.27 > 50% equity 37.94,
+DQ-09,WARNING,profitandloss,1255,dividend 111.98 > 50% equity 145.97,
+DQ-09,WARNING,profitandloss,1266,dividend 32.65 > 50% equity 60.82,
+DQ-09,WARNING,profitandloss,1269,dividend 48.21 > 50% equity 81.22,
+DQ-09,WARNING,profitandloss,1271,dividend 128.0 > 50% equity 79.4,
+DQ-13,WARNING,profitandloss,92,coverage years=2,
+DQ-09_fix,INFO,profitandloss,10,capped dividend 31.22 -> 25.38,capped_dividend
+DQ-09_fix,INFO,profitandloss,29,capped dividend 154.41 -> 145.745,capped_dividend
+DQ-09_fix,INFO,profitandloss,40,capped dividend 85.86 -> 64.785,capped_dividend
+DQ-09_fix,INFO,profitandloss,46,capped dividend 125.43 -> 65.555,capped_dividend
+DQ-09_fix,INFO,profitandloss,47,capped dividend 15.81 -> 11.965,capped_dividend
+DQ-09_fix,INFO,profitandloss,53,capped dividend 135.43 -> 132.545,capped_dividend
+DQ-09_fix,INFO,profitandloss,58,capped dividend 139.17 -> 73.44,capped_dividend
+DQ-09_fix,INFO,profitandloss,89,capped dividend 54.57 -> 16.175,capped_dividend
+DQ-09_fix,INFO,profitandloss,91,capped dividend 110.45 -> 36.915,capped_dividend
+DQ-09_fix,INFO,profitandloss,106,capped dividend 91.41 -> 38.095,capped_dividend
+DQ-09_fix,INFO,profitandloss,125,capped dividend 39.14 -> 33.51,capped_dividend
+DQ-09_fix,INFO,profitandloss,133,capped dividend 89.39 -> 11.74,capped_dividend
+DQ-09_fix,INFO,profitandloss,139,capped dividend 68.62 -> 46.04,capped_dividend
+DQ-09_fix,INFO,profitandloss,164,capped dividend 63.2 -> 34.525,capped_dividend
+DQ-09_fix,INFO,profitandloss,165,capped dividend 32.5 -> 24.52,capped_dividend
+DQ-09_fix,INFO,profitandloss,173,capped dividend 57.6 -> 11.72,capped_dividend
+DQ-09_fix,INFO,profitandloss,177,capped dividend 78.24 -> 19.8,capped_dividend
+DQ-09_fix,INFO,profitandloss,179,capped dividend 85.7 -> 63.715,capped_dividend
+DQ-09_fix,INFO,profitandloss,182,capped dividend 94.24 -> 12.395,capped_dividend
+DQ-09_fix,INFO,profitandloss,189,capped dividend 91.29 -> 70.24,capped_dividend
+DQ-09_fix,INFO,profitandloss,190,capped dividend 75.6 -> 30.865,capped_dividend
+DQ-09_fix,INFO,profitandloss,193,capped dividend 52.85 -> 16.67,capped_dividend
+DQ-09_fix,INFO,profitandloss,195,capped dividend 171.4 -> 95.66,capped_dividend
+DQ-09_fix,INFO,profitandloss,203,capped dividend 179.76 -> 29.14,capped_dividend
+DQ-09_fix,INFO,profitandloss,209,capped dividend 59.72 -> 21.16,capped_dividend
+DQ-09_fix,INFO,profitandloss,210,capped dividend 89.55 -> 84.9,capped_dividend
+DQ-09_fix,INFO,profitandloss,214,capped dividend 100.0 -> 45.595,capped_dividend
+DQ-09_fix,INFO,profitandloss,220,capped dividend 60.6 -> 32.23,capped_dividend
+DQ-09_fix,INFO,profitandloss,240,capped dividend 56.52 -> 22.04,capped_dividend
+DQ-09_fix,INFO,profitandloss,241,capped dividend 50.56 -> 11.12,capped_dividend
+DQ-09_fix,INFO,profitandloss,247,capped dividend 139.87 -> 12.445,capped_dividend
+DQ-09_fix,INFO,profitandloss,267,capped dividend 21.65 -> 20.675,capped_dividend
+DQ-09_fix,INFO,profitandloss,271,capped dividend 100.44 -> 58.415,capped_dividend
+DQ-09_fix,INFO,profitandloss,279,capped dividend 157.97 -> 123.415,capped_dividend
+DQ-09_fix,INFO,profitandloss,283,capped dividend 24.02 -> 19.755,capped_dividend
+DQ-09_fix,INFO,profitandloss,287,capped dividend 85.22 -> 51.765,capped_dividend
+DQ-09_fix,INFO,profitandloss,288,capped dividend 34.09 -> 30.155,capped_dividend
+DQ-09_fix,INFO,profitandloss,314,capped dividend 59.17 -> 55.285,capped_dividend
+DQ-09_fix,INFO,profitandloss,315,capped dividend 125.22 -> 59.44,capped_dividend
+DQ-09_fix,INFO,profitandloss,326,capped dividend 137.37 -> 39.4,capped_dividend
+DQ-09_fix,INFO,profitandloss,329,capped dividend 203.67 -> 152.8,capped_dividend
+DQ-09_fix,INFO,profitandloss,343,capped dividend 46.85 -> 23.555,capped_dividend
+DQ-09_fix,INFO,profitandloss,350,capped dividend 35.21 -> 12.76,capped_dividend
+DQ-09_fix,INFO,profitandloss,352,capped dividend 63.7 -> 42.135,capped_dividend
+DQ-09_fix,INFO,profitandloss,355,capped dividend 66.47 -> 48.12,capped_dividend
+DQ-09_fix,INFO,profitandloss,364,capped dividend 148.88 -> 139.225,capped_dividend
+DQ-09_fix,INFO,profitandloss,365,capped dividend 100.97 -> 37.51,capped_dividend
+DQ-09_fix,INFO,profitandloss,366,capped dividend 73.07 -> 55.335,capped_dividend
+DQ-09_fix,INFO,profitandloss,367,capped dividend 71.63 -> 52.73,capped_dividend
+DQ-09_fix,INFO,profitandloss,368,capped dividend 31.81 -> 18.245,capped_dividend
+DQ-09_fix,INFO,profitandloss,380,capped dividend 22.12 -> 13.325,capped_dividend
+DQ-09_fix,INFO,profitandloss,384,capped dividend 86.06 -> 43.105,capped_dividend
+DQ-09_fix,INFO,profitandloss,399,capped dividend 26.23 -> 14.05,capped_dividend
+DQ-09_fix,INFO,profitandloss,401,capped dividend 38.95 -> 36.45,capped_dividend
+DQ-09_fix,INFO,profitandloss,406,capped dividend 33.31 -> 23.565,capped_dividend
+DQ-09_fix,INFO,profitandloss,407,capped dividend 66.22 -> 41.025,capped_dividend
+DQ-09_fix,INFO,profitandloss,411,capped dividend 74.74 -> 37.76,capped_dividend
+DQ-09_fix,INFO,profitandloss,446,capped dividend 33.4 -> 13.56,capped_dividend
+DQ-09_fix,INFO,profitandloss,452,capped dividend 73.64 -> 24.57,capped_dividend
+DQ-09_fix,INFO,profitandloss,501,capped dividend 123.09 -> 81.505,capped_dividend
+DQ-09_fix,INFO,profitandloss,510,capped dividend 31.95 -> 26.49,capped_dividend
+DQ-09_fix,INFO,profitandloss,511,capped dividend 84.96 -> 74.405,capped_dividend
+DQ-09_fix,INFO,profitandloss,512,capped dividend 70.58 -> 14.39,capped_dividend
+DQ-09_fix,INFO,profitandloss,516,capped dividend 143.95 -> 85.185,capped_dividend
+DQ-09_fix,INFO,profitandloss,522,capped dividend 80.76 -> 22.96,capped_dividend
+DQ-09_fix,INFO,profitandloss,527,capped dividend 130.63 -> 116.89,capped_dividend
+DQ-09_fix,INFO,profitandloss,534,capped dividend 51.32 -> 46.245,capped_dividend
+DQ-09_fix,INFO,profitandloss,538,capped dividend 103.93 -> 49.305,capped_dividend
+DQ-09_fix,INFO,profitandloss,548,capped dividend 78.61 -> 37.97,capped_dividend
+DQ-09_fix,INFO,profitandloss,549,capped dividend 31.26 -> 11.05,capped_dividend
+DQ-09_fix,INFO,profitandloss,552,capped dividend 76.51 -> 27.155,capped_dividend
+DQ-09_fix,INFO,profitandloss,555,capped dividend 80.57 -> 70.24,capped_dividend
+DQ-09_fix,INFO,profitandloss,557,capped dividend 87.72 -> 44.9,capped_dividend
+DQ-09_fix,INFO,profitandloss,559,capped dividend 55.56 -> 44.94,capped_dividend
+DQ-09_fix,INFO,profitandloss,564,capped dividend 45.01 -> 33.08,capped_dividend
+DQ-09_fix,INFO,profitandloss,577,capped dividend 101.0 -> 22.245,capped_dividend
+DQ-09_fix,INFO,profitandloss,583,capped dividend 109.69 -> 108.915,capped_dividend
+DQ-09_fix,INFO,profitandloss,590,capped dividend 60.2 -> 52.395,capped_dividend
+DQ-09_fix,INFO,profitandloss,596,capped dividend 163.97 -> 19.63,capped_dividend
+DQ-09_fix,INFO,profitandloss,603,capped dividend 57.39 -> 36.425,capped_dividend
+DQ-09_fix,INFO,profitandloss,615,capped dividend 41.49 -> 41.45,capped_dividend
+DQ-09_fix,INFO,profitandloss,617,capped dividend 112.23 -> 88.13,capped_dividend
+DQ-09_fix,INFO,profitandloss,643,capped dividend 56.9 -> 34.0,capped_dividend
+DQ-09_fix,INFO,profitandloss,646,capped dividend 82.17 -> 20.015,capped_dividend
+DQ-09_fix,INFO,profitandloss,650,capped dividend 57.36 -> 15.02,capped_dividend
+DQ-09_fix,INFO,profitandloss,654,capped dividend 64.07 -> 16.6,capped_dividend
+DQ-09_fix,INFO,profitandloss,681,capped dividend 101.68 -> 98.34,capped_dividend
+DQ-09_fix,INFO,profitandloss,686,capped dividend 68.19 -> 27.39,capped_dividend
+DQ-09_fix,INFO,profitandloss,692,capped dividend 103.06 -> 45.815,capped_dividend
+DQ-09_fix,INFO,profitandloss,696,capped dividend 134.25 -> 31.815,capped_dividend
+DQ-09_fix,INFO,profitandloss,703,capped dividend 27.89 -> 15.17,capped_dividend
+DQ-09_fix,INFO,profitandloss,719,capped dividend 135.46 -> 34.34,capped_dividend
+DQ-09_fix,INFO,profitandloss,724,capped dividend 76.74 -> 37.19,capped_dividend
+DQ-09_fix,INFO,profitandloss,726,capped dividend 54.67 -> 37.775,capped_dividend
+DQ-09_fix,INFO,profitandloss,738,capped dividend 77.63 -> 68.535,capped_dividend
+DQ-09_fix,INFO,profitandloss,741,capped dividend 167.01 -> 36.825,capped_dividend
+DQ-09_fix,INFO,profitandloss,744,capped dividend 85.57 -> 44.605,capped_dividend
+DQ-09_fix,INFO,profitandloss,745,capped dividend 162.48 -> 151.655,capped_dividend
+DQ-09_fix,INFO,profitandloss,752,capped dividend 139.9 -> 79.5,capped_dividend
+DQ-09_fix,INFO,profitandloss,760,capped dividend 93.89 -> 36.145,capped_dividend
+DQ-09_fix,INFO,profitandloss,777,capped dividend 32.22 -> 19.565,capped_dividend
+DQ-09_fix,INFO,profitandloss,781,capped dividend 96.87 -> 64.965,capped_dividend
+DQ-09_fix,INFO,profitandloss,782,capped dividend 96.54 -> 13.015,capped_dividend
+DQ-09_fix,INFO,profitandloss,791,capped dividend 78.55 -> 55.205,capped_dividend
+DQ-09_fix,INFO,profitandloss,800,capped dividend 79.77 -> 51.93,capped_dividend
+DQ-09_fix,INFO,profitandloss,802,capped dividend 94.33 -> 18.39,capped_dividend
+DQ-09_fix,INFO,profitandloss,823,capped dividend 52.82 -> 30.44,capped_dividend
+DQ-09_fix,INFO,profitandloss,826,capped dividend 32.87 -> 26.695,capped_dividend
+DQ-09_fix,INFO,profitandloss,838,capped dividend 94.32 -> 50.535,capped_dividend
+DQ-09_fix,INFO,profitandloss,850,capped dividend 63.97 -> 34.95,capped_dividend
+DQ-09_fix,INFO,profitandloss,855,capped dividend 71.57 -> 51.14,capped_dividend
+DQ-09_fix,INFO,profitandloss,857,capped dividend 36.32 -> 31.06,capped_dividend
+DQ-09_fix,INFO,profitandloss,876,capped dividend 96.72 -> 47.4,capped_dividend
+DQ-09_fix,INFO,profitandloss,879,capped dividend 138.06 -> 33.7,capped_dividend
+DQ-09_fix,INFO,profitandloss,880,capped dividend 113.66 -> 60.225,capped_dividend
+DQ-09_fix,INFO,profitandloss,897,capped dividend 65.18 -> 30.69,capped_dividend
+DQ-09_fix,INFO,profitandloss,902,capped dividend 67.58 -> 30.6,capped_dividend
+DQ-09_fix,INFO,profitandloss,903,capped dividend 52.28 -> 42.855,capped_dividend
+DQ-09_fix,INFO,profitandloss,910,capped dividend 84.12 -> 19.015,capped_dividend
+DQ-09_fix,INFO,profitandloss,921,capped dividend 11.47 -> 10.29,capped_dividend
+DQ-09_fix,INFO,profitandloss,929,capped dividend 92.38 -> 62.635,capped_dividend
+DQ-09_fix,INFO,profitandloss,933,capped dividend 87.02 -> 11.19,capped_dividend
+DQ-09_fix,INFO,profitandloss,936,capped dividend 65.42 -> 38.975,capped_dividend
+DQ-09_fix,INFO,profitandloss,941,capped dividend 65.42 -> 64.815,capped_dividend
+DQ-09_fix,INFO,profitandloss,950,capped dividend 72.25 -> 51.795,capped_dividend
+DQ-09_fix,INFO,profitandloss,975,capped dividend 174.22 -> 139.445,capped_dividend
+DQ-09_fix,INFO,profitandloss,977,capped dividend 104.55 -> 72.57,capped_dividend
+DQ-09_fix,INFO,profitandloss,978,capped dividend 51.74 -> 19.465,capped_dividend
+DQ-09_fix,INFO,profitandloss,980,capped dividend 108.34 -> 34.05,capped_dividend
+DQ-09_fix,INFO,profitandloss,998,capped dividend 87.68 -> 51.455,capped_dividend
+DQ-09_fix,INFO,profitandloss,1000,capped dividend 62.67 -> 23.15,capped_dividend
+DQ-09_fix,INFO,profitandloss,1003,capped dividend 61.29 -> 11.75,capped_dividend
+DQ-09_fix,INFO,profitandloss,1010,capped dividend 56.68 -> 29.555,capped_dividend
+DQ-09_fix,INFO,profitandloss,1015,capped dividend 43.02 -> 17.94,capped_dividend
+DQ-09_fix,INFO,profitandloss,1027,capped dividend 115.95 -> 80.41,capped_dividend
+DQ-09_fix,INFO,profitandloss,1038,capped dividend 40.53 -> 38.175,capped_dividend
+DQ-09_fix,INFO,profitandloss,1043,capped dividend 30.58 -> 28.87,capped_dividend
+DQ-09_fix,INFO,profitandloss,1048,capped dividend 16.83 -> 15.16,capped_dividend
+DQ-09_fix,INFO,profitandloss,1050,capped dividend 56.3 -> 35.19,capped_dividend
+DQ-09_fix,INFO,profitandloss,1061,capped dividend 198.58 -> 23.245,capped_dividend
+DQ-09_fix,INFO,profitandloss,1078,capped dividend 52.22 -> 18.7,capped_dividend
+DQ-09_fix,INFO,profitandloss,1079,capped dividend 112.47 -> 108.24,capped_dividend
+DQ-09_fix,INFO,profitandloss,1090,capped dividend 51.51 -> 21.955,capped_dividend
+DQ-09_fix,INFO,profitandloss,1104,capped dividend 65.31 -> 34.995,capped_dividend
+DQ-09_fix,INFO,profitandloss,1149,capped dividend 64.8 -> 42.51,capped_dividend
+DQ-09_fix,INFO,profitandloss,1156,capped dividend 48.0 -> 41.59,capped_dividend
+DQ-09_fix,INFO,profitandloss,1170,capped dividend 25.07 -> 12.51,capped_dividend
+DQ-09_fix,INFO,profitandloss,1171,capped dividend 101.55 -> 52.11,capped_dividend
+DQ-09_fix,INFO,profitandloss,1174,capped dividend 95.73 -> 16.75,capped_dividend
+DQ-09_fix,INFO,profitandloss,1177,capped dividend 39.96 -> 18.665,capped_dividend
+DQ-09_fix,INFO,profitandloss,1192,capped dividend 144.95 -> 87.895,capped_dividend
+DQ-09_fix,INFO,profitandloss,1194,capped dividend 79.27 -> 13.94,capped_dividend
+DQ-09_fix,INFO,profitandloss,1208,capped dividend 81.63 -> 36.94,capped_dividend
+DQ-09_fix,INFO,profitandloss,1223,capped dividend 70.17 -> 48.94,capped_dividend
+DQ-09_fix,INFO,profitandloss,1235,capped dividend 69.71 -> 11.46,capped_dividend
+DQ-09_fix,INFO,profitandloss,1237,capped dividend 55.18 -> 25.83,capped_dividend
+DQ-09_fix,INFO,profitandloss,1251,capped dividend 24.27 -> 18.97,capped_dividend
+DQ-09_fix,INFO,profitandloss,1255,capped dividend 111.98 -> 72.985,capped_dividend
+DQ-09_fix,INFO,profitandloss,1266,capped dividend 32.65 -> 30.41,capped_dividend
+DQ-09_fix,INFO,profitandloss,1269,capped dividend 48.21 -> 40.61,capped_dividend
+DQ-09_fix,INFO,profitandloss,1271,capped dividend 128.0 -> 39.7,capped_dividend
+DQ-04_fix,INFO,balancesheet,20,adjusted equity 179.19 -> 179.24 (diff 0.05000000000006821),adjusted_equity
+DQ-04_fix,INFO,balancesheet,46,adjusted equity 131.11 -> 131.04000000000002 (diff -0.06999999999999318),adjusted_equity
+DQ-04_fix,INFO,balancesheet,51,adjusted equity 79.66 -> 79.67 (diff 0.010000000000005116),adjusted_equity
+DQ-04_fix,INFO,balancesheet,56,adjusted equity 191.01 -> 191.09 (diff 0.08000000000004093),adjusted_equity
+DQ-04_fix,INFO,balancesheet,113,adjusted equity 311.02 -> 310.96 (diff -0.06000000000005912),adjusted_equity
+DQ-04_fix,INFO,balancesheet,151,adjusted equity 163.01 -> 162.99999999999997 (diff -0.010000000000047748),adjusted_equity
+DQ-04_fix,INFO,balancesheet,173,adjusted equity 23.44 -> 23.53 (diff 0.09000000000000341),adjusted_equity
+DQ-04_fix,INFO,balancesheet,190,adjusted equity 61.73 -> 61.81 (diff 0.0800000000000125),adjusted_equity
+DQ-04_fix,INFO,balancesheet,215,adjusted equity 194.96 -> 194.87 (diff -0.09000000000003183),adjusted_equity
+DQ-04_fix,INFO,balancesheet,254,adjusted equity 169.41 -> 169.42000000000002 (diff 0.009999999999990905),adjusted_equity
+DQ-04_fix,INFO,balancesheet,421,adjusted equity 192.91 -> 192.93999999999994 (diff 0.029999999999972715),adjusted_equity
+DQ-04_fix,INFO,balancesheet,612,adjusted equity 121.72 -> 121.69 (diff -0.029999999999972715),adjusted_equity
+DQ-04_fix,INFO,balancesheet,671,adjusted equity 207.53 -> 207.55999999999997 (diff 0.029999999999972715),adjusted_equity
+DQ-04_fix,INFO,balancesheet,683,adjusted equity 445.21 -> 445.15 (diff -0.05999999999994543),adjusted_equity
+DQ-04_fix,INFO,balancesheet,787,adjusted equity 333.03 -> 332.99999999999994 (diff -0.030000000000086402),adjusted_equity
+DQ-04_fix,INFO,balancesheet,879,adjusted equity 67.4 -> 67.46000000000001 (diff 0.060000000000002274),adjusted_equity
+DQ-04_fix,INFO,balancesheet,939,adjusted equity 41.65 -> 41.660000000000025 (diff 0.010000000000047748),adjusted_equity
+DQ-04_fix,INFO,balancesheet,982,adjusted equity 97.57 -> 97.66 (diff 0.09000000000000341),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1096,adjusted equity 344.29 -> 344.39 (diff 0.09999999999990905),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1114,adjusted equity 285.68 -> 285.70000000000005 (diff 0.020000000000095497),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1119,adjusted equity 375.42 -> 375.46999999999997 (diff 0.049999999999954525),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1120,adjusted equity 465.55 -> 465.52 (diff -0.03000000000002956),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1224,adjusted equity 478.59 -> 478.53 (diff -0.05999999999994543),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1245,adjusted equity 98.52 -> 98.57000000000001 (diff 0.05000000000001137),adjusted_equity
+DQ-04_fix,INFO,balancesheet,1250,adjusted equity 315.54 -> 315.55 (diff 0.009999999999990905),adjusted_equity
