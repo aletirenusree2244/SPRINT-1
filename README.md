@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Equity Dashboard
 
 ## Run the dashboard
@@ -36,3 +37,6 @@ This creates:
 
 - Data is sourced from `nifty100.db` and Excel files in the `data/` folder.
 - The screener uses live filters from `screener_config.yaml`.
+=======
+# SPRINT-1
+>>>>>>> 1179338c91d6997b0a948e7bc0ac0415e3bbd3fb
