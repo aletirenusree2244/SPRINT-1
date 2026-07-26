@@ -1,0 +1,65 @@
+"""Analytics package for Sprint 2 KPI computations."""
+
+from .ratios import (
+    net_profit_margin,
+    operating_profit_margin,
+    cross_check_opm,
+    return_on_equity,
+    return_on_capital_employed,
+    roce_benchmark,
+    return_on_assets,
+    debt_to_equity,
+    high_leverage_flag,
+    interest_coverage_ratio,
+    icr_label,
+    icr_warning_flag,
+    net_debt,
+    asset_turnover,
+)
+from .cagr import (
+    compute_cagr,
+    compute_cagr_for_series,
+    revenue_cagr,
+    pat_cagr,
+    eps_cagr,
+)
+from .cashflow import (
+    free_cash_flow,
+    cfo_quality_score,
+    capex_intensity,
+    capex_intensity_label,
+    fcf_conversion_rate,
+    capital_allocation_pattern,
+    generate_capital_allocation_csv,
+)
+from .financial_ratios import build_financial_ratios_df
+
+__all__ = [
+    'net_profit_margin',
+    'operating_profit_margin',
+    'cross_check_opm',
+    'return_on_equity',
+    'return_on_capital_employed',
+    'roce_benchmark',
+    'return_on_assets',
+    'debt_to_equity',
+    'high_leverage_flag',
+    'interest_coverage_ratio',
+    'icr_label',
+    'icr_warning_flag',
+    'net_debt',
+    'asset_turnover',
+    'compute_cagr',
+    'compute_cagr_for_series',
+    'revenue_cagr',
+    'pat_cagr',
+    'eps_cagr',
+    'free_cash_flow',
+    'cfo_quality_score',
+    'capex_intensity',
+    'capex_intensity_label',
+    'fcf_conversion_rate',
+    'capital_allocation_pattern',
+    'generate_capital_allocation_csv',
+    'build_financial_ratios_df',
+]

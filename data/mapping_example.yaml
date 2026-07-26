@@ -1,0 +1,44 @@
+-
+  excel_path: data_sources/companies.csv
+  sheet: Companies
+  table: companies
+-
+  excel_path: data_sources/profitandloss.csv
+  sheet: ProfitAndLoss
+  table: profitandloss
+-
+  excel_path: data_sources/balancesheet.csv
+  sheet: BalanceSheet
+  table: balancesheet
+-
+  excel_path: data_sources/cashflow.csv
+  sheet: CashFlow
+  table: cashflow
+-
+  excel_path: data_sources/stock_prices.csv
+  sheet: Prices
+  table: stock_prices
+-
+  excel_path: data_sources/analysis.csv
+  sheet: Analysis
+  table: analysis
+-
+  excel_path: data_sources/documents.csv
+  sheet: Documents
+  table: documents
+-
+  excel_path: data_sources/prosandcons.csv
+  sheet: ProsAndCons
+  table: prosandcons
+-
+  excel_path: data_sources/sectors.csv
+  sheet: Sectors
+  table: sectors
+-
+  excel_path: data_sources/financial_ratios.csv
+  sheet: Ratios
+  table: financial_ratios
+-
+  excel_path: data_sources/peer_groups.csv
+  sheet: PeerGroups
+  table: peer_groups

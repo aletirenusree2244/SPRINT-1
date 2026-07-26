@@ -1,0 +1,111 @@
+selected_preset: balanced
+presets:
+  quality:
+    label: Quality
+    filters:
+      roe_min: 12
+      de_max: 5
+      fcf_min: 0
+      revenue_cagr_5yr_min: 5
+      pat_cagr_5yr_min: 5
+      opm_min: 8
+      pe_max: 30
+      pb_max: 8
+      dividend_yield_min: 1
+      icr_min: 2
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 0
+      asset_turnover_min: 0
+      sales_min: 0
+  value:
+    label: Value
+    filters:
+      roe_min: 8
+      de_max: 3
+      fcf_min: 0
+      revenue_cagr_5yr_min: 0
+      pat_cagr_5yr_min: 0
+      opm_min: 5
+      pe_max: 15
+      pb_max: 3
+      dividend_yield_min: 2
+      icr_min: 1.5
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 0
+      asset_turnover_min: 0
+      sales_min: 0
+  growth:
+    label: Growth
+    filters:
+      roe_min: 10
+      de_max: 5
+      fcf_min: -100
+      revenue_cagr_5yr_min: 8
+      pat_cagr_5yr_min: 8
+      opm_min: 6
+      pe_max: 40
+      pb_max: 10
+      dividend_yield_min: 0
+      icr_min: 1
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 8
+      asset_turnover_min: 0
+      sales_min: 0
+  income:
+    label: Income
+    filters:
+      roe_min: 6
+      de_max: 4
+      fcf_min: 0
+      revenue_cagr_5yr_min: 0
+      pat_cagr_5yr_min: 0
+      opm_min: 5
+      pe_max: 25
+      pb_max: 6
+      dividend_yield_min: 3
+      icr_min: 1.5
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 0
+      asset_turnover_min: 0
+      sales_min: 0
+  balanced:
+    label: Balanced
+    filters:
+      roe_min: 8
+      de_max: 4
+      fcf_min: 0
+      revenue_cagr_5yr_min: 5
+      pat_cagr_5yr_min: 5
+      opm_min: 7
+      pe_max: 25
+      pb_max: 7
+      dividend_yield_min: 1
+      icr_min: 1.5
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 5
+      asset_turnover_min: 0
+      sales_min: 0
+  conservative:
+    label: Conservative
+    filters:
+      roe_min: 6
+      de_max: 2
+      fcf_min: 0
+      revenue_cagr_5yr_min: 0
+      pat_cagr_5yr_min: 0
+      opm_min: 6
+      pe_max: 20
+      pb_max: 5
+      dividend_yield_min: 2
+      icr_min: 2
+      market_cap_min: 0
+      net_profit_min: 0
+      eps_cagr_min: 0
+      asset_turnover_min: 0
+      sales_min: 0
+custom_thresholds: {}
